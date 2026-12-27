@@ -26,7 +26,7 @@
       vars:
         packages:
           - git
-          - openjdk-21-jdk
+          - openjdk-25-jdk-headless
           - supervisor
           - inotify-tools # Used by launcher.sh
       tags:
