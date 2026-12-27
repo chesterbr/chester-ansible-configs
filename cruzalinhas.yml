@@ -33,7 +33,6 @@
           - libsqlite3-dev
           - xvfb
           - firefox
-          - default-jdk
           - nodejs
           - makepasswd
           - supervisor
