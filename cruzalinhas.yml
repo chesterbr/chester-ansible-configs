@@ -31,10 +31,7 @@
         packages:
           - git
           - libsqlite3-dev
-          - xvfb
-          - firefox
           - nodejs
-          - makepasswd
           - supervisor
 
     - name: Add cruzalinhas upstream to server config
